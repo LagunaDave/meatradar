@@ -1,0 +1,58 @@
+{
+ "sellers": {
+  "portroad": {
+   "name": "Porter Road",
+   "url": "https://porterroad.com",
+   "shipping": "See seller",
+   "network": "ShareASale"
+  },
+  "srf": {
+   "name": "Snake River Farms",
+   "url": "https://www.snakeriverfarms.com",
+   "shipping": "See seller",
+   "network": "Impact"
+  },
+  "goodranchers": {
+   "name": "Good Ranchers",
+   "url": "https://www.goodranchers.com",
+   "shipping": "See seller",
+   "network": "Awin"
+  },
+  "meatnbone": {
+   "name": "Meat N Bone",
+   "url": "https://meatnbone.com",
+   "shipping": "See seller",
+   "network": "FlexOffers"
+  },
+  "holygrail": {
+   "name": "Holy Grail Steak",
+   "url": "https://www.holygrailsteak.com",
+   "shipping": "See seller",
+   "network": "Several"
+  },
+  "sizzlefish": {
+   "name": "Sizzlefish",
+   "url": "https://www.sizzlefish.com",
+   "shipping": "See seller",
+   "network": "Awin"
+  },
+  "honestbison": {
+   "name": "The Honest Bison",
+   "url": "https://www.thehonestbison.com",
+   "shipping": "See seller",
+   "network": "FlexOffers"
+  },
+  "lukes": {
+   "name": "Luke's Lobster",
+   "url": "https://www.lukeslobster.com",
+   "shipping": "See seller",
+   "network": "Awin"
+  },
+  "fon": {
+   "name": "Force of Nature",
+   "url": "https://forceofnature.com",
+   "shipping": "See seller",
+   "network": "Form"
+  }
+ }
+}

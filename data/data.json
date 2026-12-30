@@ -1,0 +1,35 @@
+{"collected":"2026-12-30","sellers":{
+"portroad":{"name":"Porter Road","url":"https://porterroad.com","shipping":"See seller","network":"ShareASale"},
+"srf":{"name":"Snake River Farms","url":"https://www.snakeriverfarms.com","shipping":"See seller","network":"Impact"},
+"goodranchers":{"name":"Good Ranchers","url":"https://www.goodranchers.com","shipping":"See seller","network":"Awin"},
+"meatnbone":{"name":"Meat N Bone","url":"https://meatnbone.com","shipping":"See seller","network":"FlexOffers"},
+"holygrail":{"name":"Holy Grail Steak","url":"https://www.holygrailsteak.com","shipping":"See seller","network":"Several"},
+"sizzlefish":{"name":"Sizzlefish","url":"https://www.sizzlefish.com","shipping":"See seller","network":"Awin"},
+"honestbison":{"name":"The Honest Bison","url":"https://www.thehonestbison.com","shipping":"See seller","network":"FlexOffers"},
+"lukes":{"name":"Luke's Lobster","url":"https://www.lukeslobster.com","shipping":"See seller","network":"Awin"},
+"crowdcow":{"name":"Crowd Cow","url":"https://www.crowdcow.com","shipping":"See seller","network":"Impact"},
+"fon":{"name":"Force of Nature","url":"https://forceofnature.com","shipping":"See seller","network":"Form"}},
+"products":[
+{"s":"crowdcow","t":"Filet Mignon Steak, grass fed (Frigorifico Pando)","cut":"filet mignon","protein":"beef","grade":"Not stated","price":26.54,"lb":0.5,"fz":"Frozen"},
+{"s":"crowdcow","t":"Filet Mignon Steak (Frigorifico Pando Farms)","cut":"filet mignon","protein":"beef","grade":"Not stated","price":25.49,"lb":0.5,"fz":"Frozen"},
+{"s":"crowdcow","t":"Japanese A5 Wagyu Ribeye Steak (Kagoshima Farms)","cut":"ribeye","protein":"beef","grade":"Wagyu","price":116.14,"lb":0.8125,"fz":"Frozen"},
+{"s":"srf","t":"Dry-Aged Thin-Cut Ribeye Steaks, 4 pack (20 oz total)","cut":"ribeye","protein":"beef","grade":"Not stated","price":129,"lb":1.25,"fz":"Frozen"},
+{"s":"srf","t":"Wagyu Brisket Flat, small (6 to 8 lb, midpoint used)","cut":"brisket","protein":"beef","grade":"Wagyu","price":129,"lb":7,"fz":"Frozen","est":true},
+{"s":"meatnbone","t":"86/14 Ground Beef, USDA Prime/Choice","cut":"ground beef","protein":"beef","grade":"Prime","price":10.99,"lb":1,"fz":"Frozen"},
+{"s":"goodranchers","t":"Tenderloin Steak Tips","cut":"steak tips","protein":"beef","grade":"Not stated","price":19.99,"lb":null,"fz":"Frozen"},
+{"s":"honestbison","t":"Bison Tenderloin Tips, 8 oz","cut":"bison","protein":"bison","grade":"Not stated","price":31,"lb":0.5,"fz":"Frozen"},
+{"s":"honestbison","t":"Bison Oxtail","cut":"bison","protein":"bison","grade":"Not stated","price":20,"lb":1,"fz":"Frozen"},
+{"s":"honestbison","t":"Bison Tongue","cut":"bison","protein":"bison","grade":"Not stated","price":9,"lb":1.5,"fz":"Frozen"},
+{"s":"lukes","t":"Jonah Crab Meat with Luke's Seasoning, 1 lb","cut":"crab","protein":"seafood","grade":"Wild","price":94,"lb":1,"fz":"Fresh"},
+{"s":"sizzlefish","t":"Smoked Sablefish (Black Cod), 1 pack (about 4 oz)","cut":"sablefish","protein":"seafood","grade":"Wild","price":18.95,"lb":0.25,"fz":"Frozen"},
+{"s":"portroad","t":"Meat Lover's Gift Box (about 8 lb)","cut":"gift box","protein":"gift","grade":"Gift set","price":145,"lb":8,"fz":"Frozen","gift":{"who":["steak","bbq"],"mode":"One time"}},
+{"s":"portroad","t":"$100 Gift Box (about 6.7 lb)","cut":"gift box","protein":"gift","grade":"Gift set","price":100,"lb":6.7,"fz":"Frozen","gift":{"who":["steak","bbq"],"mode":"One time"}},
+{"s":"holygrail","t":"American Kobe Beef and Maple Bacon Snack Sticks, case of 12 packs","cut":"gift box","protein":"gift","grade":"Gift set","price":144,"lb":4.5,"fz":"Shelf stable","gift":{"who":["bacon","jerky"],"mode":"One time"}},
+{"s":"fon","t":"Heat & Eat Box","cut":"gift box","protein":"gift","grade":"Gift set","price":218,"lb":null,"fz":"Frozen","gift":{"who":["steak","bbq"],"mode":"One time"}}
+],
+"monthly":[
+{"name":"Bacon Club","seller":"Baker's Bacon","who":["bacon"],"note":"Monthly bacon subscription. Price not yet pulled."},
+{"name":"Monthly meat box","seller":"ButcherBox","who":["steak","bbq"],"note":"Subscription box. Gift options to be confirmed."},
+{"name":"Wild seafood box","seller":"Wild Alaskan Company","who":["seafood"],"note":"Monthly or bimonthly fish. Price not yet pulled."},
+{"name":"Membership","seller":"Snake River Farms","who":["steak","bbq"],"note":"Monthly membership. Price not yet pulled."}
+]}
