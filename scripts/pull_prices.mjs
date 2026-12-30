@@ -60,3 +60,4 @@ if (process.argv[1] && process.argv[1].endsWith("pull_prices.mjs")) {
   fs.writeFileSync("data/data.json", JSON.stringify(next));
   console.log(`Wrote ${products.length} products. ${log.length} issues.`); log.forEach(l => console.log(l));
 }
+// retrigger 19:20
